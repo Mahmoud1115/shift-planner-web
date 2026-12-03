@@ -19,6 +19,24 @@
 @media (prefers-reduced-transparency:reduce),(prefers-contrast:more) {
   .panel,dialog,dialog.dayedit,.payout,.metric,.toolbar {background:#faf4e5;backdrop-filter:none;-webkit-backdrop-filter:none}
 }
+
+/* Keep the glass edges while strengthening the surfaces behind text. */
+body {color:#261d10}
+.panel,dialog,dialog.dayedit {background-color:#fff4d7cc;border-color:#796848}
+.payout,.metric,.toolbar {background:#fffaf0;border-color:#857457}
+.hint,.formula,.count,small {color:#51452f}
+.total,.rates b {color:#493000}
+.day.on {background:#c2d5a9;color:#203716;border-color:#647f49}
+.day.on .glyph {color:#315322}
+.day.off {background:#fff9ed;color:#382f21;border-color:#97876e}
+.day.extra {background:#f8cf78;color:#492d04;border-color:#92600f}
+.day.absent,.day.sick {background:#f2c9bd;color:#5a2319;border-color:#97594b}
+.day.leave {background:#d2dfdf;color:#193b3c;border-color:#657e80}
+.day.today {outline:3px solid #392908;outline-offset:-3px}
+.date {background:#f1dfab;color:#463107;border-color:#9c803f}
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more) {
+  .panel,dialog,dialog.dayedit {background:#fff4dd}
+}
 </style>
 </head><body><!-- ISC License
 
