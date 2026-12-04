@@ -1,4 +1,4 @@
-const cacheName = 'dune-shifts-v16';
+const cacheName = 'dune-shifts-v17';
 const assets = ['./index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
